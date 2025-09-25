@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+
+.container {
+    max-width: 1680px;
+    padding: 0 285px;
+    margin: 0 auto;
+}
+
+@media (max-width: 992px){
+    .container{
+        padding: 0 47px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container{
+        padding: 0 29px;
+    }
+}

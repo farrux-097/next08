@@ -1,0 +1,45 @@
+{
+    "header": {
+        "tagline": "We have been developing corporate identities since 2009",
+        "phone": "8 (495) 156-39-11"
+    },
+    "hero": {
+        "title": "Do you need a corporate identity or rebranding?",
+        "subtitle": "We will develop it in as little as 10 days",
+        "portfolioBtn": "Portfolio",
+        "requestBtn": "Submit a Request"
+    },
+    "product": {
+        "title": "What is corporate identity",
+        "text": "This is a set of those unique 'features' by which a client distinguishes you from other companies. Corporate identity reflects the brand’s mission and values, serves as a way of identification, and shapes a certain perception in communication with consumers. Ideally, the development of corporate identity should take place simultaneously with the creation of the business and the formation of its fundamental ideas. There is also a second option: the business has existed for some time and needs a restart - this is called redesign or rebranding. In a world of tough competition, it is important to stay 'in trend', keep up with changes in consumer behavior, and 'speak' the same language with them."
+    },
+    "about": {
+        "title": "The name and logo are important components of corporate identity, but that’s only the beginning. Below are the main elements:",
+        "items": {
+            "1": "Company name",
+            "2": "Logo – the main graphic symbol",
+            "3": "Corporate colors for all communication (online and offline)",
+            "4": "Font",
+            "5": "Corporate identity carriers. This set varies depending on the company’s needs: business cards, letterheads and other business documentation, packaging, promotional products, vehicle branding."
+        }
+    },
+    "contact": {
+        "title": "How much does a corporate identity cost?",
+        "text1": "Each task of developing a corporate identity is unique for us — it’s a new challenge and new emotions. We fundamentally do not offer standardized packages like “economy”, “standard”, or “premium”; we don’t stamp, we create.",
+        "text2": "The cost of developing a corporate identity in our agency starts from 120,000 rubles. The final price cannot be determined without a briefing — let’s have a call and discuss your project!",
+        "bonus": "\"Every client of our agency receives a pleasant bonus at the end of the project, which we will reveal below ▼\""
+    },
+    "footer": {
+        "brandTitle": "Free.",
+        "brandDesc": "We create corporate identity and branding that works for your business. Modern solutions for modern companies.",
+        "navTitle": "Navigation",
+        "nav": {
+            "portfolio": "Portfolio",
+            "services": "Services",
+            "about": "About Us",
+            "contacts": "Contacts"
+        },
+        "socialTitle": "Follow us",
+        "rights": "All rights reserved."
+    }
+}
